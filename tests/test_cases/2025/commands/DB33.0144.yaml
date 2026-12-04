@@ -1,0 +1,23 @@
+command_id: DB33.0144
+test_cases:
+- expected_values:
+    EQ_RAT: 0.854
+  response: 18DAF1580441446D50
+- expected_values:
+    EQ_RAT: 0.85718
+  response: 18DAF1580441446DB8
+- expected_values:
+    EQ_RAT: 0.9624
+  response: 18DAF1580441447B30
+- expected_values:
+    EQ_RAT: 0.99976
+  response: 18DAF1580441447FF8
+- expected_values:
+    EQ_RAT: 1
+  response: 18DAF1580441448000
+- expected_values:
+    EQ_RAT: 1.11694
+  response: 18DAF1580441448EF8
+- expected_values:
+    EQ_RAT: 1.99
+  response: 18DAF158044144FFFF
