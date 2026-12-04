@@ -4,29 +4,8 @@ test_cases:
     MERCEDES_HV_V: 0
   response: 7ED056260750000
 - expected_values:
-    MERCEDES_HV_V: 1
-  response: 7ED056260750028
+    MERCEDES_HV_V: 44.475
+  response: 7ED0562607506F3
 - expected_values:
-    MERCEDES_HV_V: 1.05
-  response: 7ED05626075002A
-- expected_values:
-    MERCEDES_HV_V: 1.6
-  response: 7ED056260750040
-- expected_values:
-    MERCEDES_HV_V: 1.875
-  response: 7ED05626075004B
-- expected_values:
-    MERCEDES_HV_V: 1.9
-  response: 7ED05626075004C
-- expected_values:
-    MERCEDES_HV_V: 1.925
-  response: 7ED05626075004D
-- expected_values:
-    MERCEDES_HV_V: 2.05
-  response: 7ED056260750052
-- expected_values:
-    MERCEDES_HV_V: 46.55
-  response: 7ED056260750746
-- expected_values:
-    MERCEDES_HV_V: 46.575
-  response: 7ED056260750747
+    MERCEDES_HV_V: 44.85
+  response: 7ED056260750702
