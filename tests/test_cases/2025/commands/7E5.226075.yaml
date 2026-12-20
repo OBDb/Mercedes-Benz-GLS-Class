@@ -7,5 +7,5 @@ test_cases:
     MERCEDES_HV_V: 44.75
   response: 7ED0562607506FE
 - expected_values:
-    MERCEDES_HV_V: 44.85
-  response: 7ED056260750702
+    MERCEDES_HV_V: 51.225
+  response: 7ED056260750801
