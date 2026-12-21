@@ -10,6 +10,9 @@ test_cases:
     MERCEDES_HV_SOC: 71.4
   response: 7ED056260501BE4
 - expected_values:
+    MERCEDES_HV_SOC: 72.08
+  response: 7ED056260501C28
+- expected_values:
     MERCEDES_HV_SOC: 72.1
   response: 7ED056260501C2A
 - expected_values:
