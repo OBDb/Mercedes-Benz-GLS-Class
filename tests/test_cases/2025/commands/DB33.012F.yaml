@@ -1,8 +1,8 @@
 command_id: DB33.012F
 test_cases:
 - expected_values:
-    FLI: 9.41176
-  response: 18DAF15803412F18
+    FLI: 7.45098
+  response: 18DAF15803412F13
 - expected_values:
-    FLI: 96.86275
-  response: 18DAF15803412FF7
+    FLI: 99.60784
+  response: 18DAF15803412FFE
