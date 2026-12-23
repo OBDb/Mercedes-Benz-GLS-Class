@@ -7,6 +7,9 @@ test_cases:
     MERCEDES_HV_A: 24
   response: 7ED0562605300F0
 - expected_values:
+    MERCEDES_HV_A: 64
+  response: 7ED056260530280
+- expected_values:
     MERCEDES_HV_A: 100
   response: 7ED056260530618
 - expected_values:
